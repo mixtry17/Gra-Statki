@@ -1,0 +1,59 @@
+Gracz o nicku mx otworzyl gre
+mx postawil poziomo statek o 2 polach i wspolrzednych a0
+mx postawil poziomo statek o 3 polach i wspolrzednych a1
+mx postawil poziomo statek o 3 polach i wspolrzednych a2
+mx postawil poziomo statek o 4 polach i wspolrzednych a3
+mx postawil poziomo statek o 5 polach i wspolrzednych a4
+AI postawil poziomo statek o 5 polach i wspolrzednych c8
+AI postawil pionowo statek o 4 polach i wspolrzednych a4
+AI postawil pionowo statek o 3 polach i wspolrzednych c0
+AI postawil pionowo statek o 3 polach i wspolrzednych j2
+AI postawil pionowo statek o 2 polach i wspolrzednych j6
+Gracz oddal strzal w pole a1. Pudlo
+Gracz oddal strzal w pole g5. Pudlo
+Gracz o nicku mix otworzyl gre
+mix postawil poziomo statek o 2 polach i wspolrzednych a1
+mix postawil poziomo statek o 3 polach i wspolrzednych a2
+mix postawil poziomo statek o 3 polach i wspolrzednych a3
+mix postawil poziomo statek o 4 polach i wspolrzednych a4
+mix postawil poziomo statek o 5 polach i wspolrzednych a5
+AI postawil pionowo statek o 5 polach i wspolrzednych a1
+AI postawil poziomo statek o 4 polach i wspolrzednych f5
+AI postawil poziomo statek o 3 polach i wspolrzednych c4
+AI postawil poziomo statek o 3 polach i wspolrzednych e8
+AI postawil pionowo statek o 2 polach i wspolrzednych a8
+Gracz oddal strzal w pole a1. Trafiony
+Gracz oddal strzal w pole a2. Trafiony
+Gracz oddal strzal w pole a3. Trafiony
+Gracz oddal strzal w pole a0. Pudlo
+AI oddal strzal w pole c2. Pudlo
+AI oddal strzal w pole i1. Pudlo
+Gracz o nicku mix otworzyl gre
+mix postawil poziomo statek o 2 polach i wspolrzednych a0
+mix postawil poziomo statek o 3 polach i wspolrzednych a1
+mix postawil poziomo statek o 3 polach i wspolrzednych a2
+mix postawil poziomo statek o 4 polach i wspolrzednych a3
+mix postawil poziomo statek o 5 polach i wspolrzednych a4
+AI postawil pionowo statek o 5 polach i wspolrzednych a0
+AI postawil pionowo statek o 4 polach i wspolrzednych i0
+AI postawil poziomo statek o 3 polach i wspolrzednych b3
+AI postawil poziomo statek o 3 polach i wspolrzednych d9
+AI postawil pionowo statek o 2 polach i wspolrzednych i6
+Gracz oddal strzal w pole a1. Trafiony
+Gracz oddal strzal w pole a2. Trafiony
+Gracz oddal strzal w pole a3. Trafiony
+Gracz oddal strzal w pole a4. Trafiony
+Gracz oddal strzal w pole a0. Trafiony, zatopiony
+Gracz oddal strzal w pole f4. Pudlo
+AI oddal strzal w pole d0. Pudlo
+Gracz oddal strzal w pole a7. Pudlo
+AI oddal strzal w pole d7. Pudlo
+Gracz oddal strzal w pole a5. Pudlo
+AI oddal strzal w pole e4. Trafiony
+AI oddal strzal w pole i9. Pudlo
+Gracz oddal strzal w pole f5. Pudlo
+AI oddal strzal w pole h6. Pudlo
+Gracz oddal strzal w pole f6. Pudlo
+AI oddal strzal w pole b8. Pudlo
+Gracz oddal strzal w pole f7. Pudlo
+AI oddal strzal w pole f3. Pudlo

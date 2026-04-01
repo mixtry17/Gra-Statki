@@ -1,0 +1,39 @@
+1. Podanie nicku gracza
+
+Dowolne znaki na klawiaturze (do 50 znaków)
+
+np: 
+jan
+
+2. Stawianie statków
+
+Program poprosi użytkownika o ustawienie 5 statków:
+
+1 lub 0 aby wybrać orientację statku i litera a-j oraz cyfra 0-9 aby wybrać współrzędne górnego pola statku
+
+np:
+1
+a0
+1
+b2
+0
+c5
+0
+d6
+1
+f5
+
+3. Strzelanie
+
+Podanie koordynatów strzału (litera a-j i cyfra 0-9)
+
+np:
+a0
+a1
+a2
+...
+j9
+
+*program bedzie prosił o wprowadzanie danych do momentu wygranej użytkownika lub komputera
+
+W przypadku błędnego wprowadzenia danych program poprosi o ponowne ich wprowadzenie
